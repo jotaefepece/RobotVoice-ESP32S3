@@ -153,6 +153,14 @@ Silence detection is based on audio signal levels and can be affected by the aco
 
 The eight-file capacity is designed around the configured maximum recording duration and available flash space. And the recorded hardware validation used different-length recordings.
 
+### Hardware prototype
+
+![RobotVoice prototypes](docs/dual-prototype-test.jpg)
+
+Two independent ESP32-S3 prototypes used for parallel
+hardware testing and firmware validation.
+
+
 ## Author
 
 José Fernando Poblete Cabezas.
