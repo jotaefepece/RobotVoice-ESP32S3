@@ -157,6 +157,9 @@ The eight-file capacity is designed around the configured maximum recording dura
 
 ![RobotVoice prototypes](docs/dual-prototype-test.jpg)
 
+<img src="docs/dual-prototype-test.jpg" 
+     alt="RobotVoice prototypes" width="650">
+
 Two independent ESP32-S3 prototypes used for parallel
 hardware testing and firmware validation.
 
