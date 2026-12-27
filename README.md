@@ -98,11 +98,8 @@ The prototype uses a custom partition table for its 16 MiB flash memory. NVS occ
 
 The recording format uses two bytes per sample. At 16,000 samples per second, a 30-second recording requires 960,000 bytes of PCM data. The corresponding WAV file contains an additional 44-byte header.
 
-Eight maximum-duration WAV files therefore require 7,680,352 bytes before filesystem overhead. Actual files are sized according to the number of captured samples rather than being padded to the maximum duration.
-
 Recordings are assigned sequential filenames such as `audio_00000001.wav`. On startup, the application reconstructs the recording history from these filenames and verifies the WAV headers and file lengths. The recording index does not require a separate NVS entry.
 
-The storage component writes new recordings to a temporary file, closes and validates the file, and then publishes it under its final name. When sufficient free space is available, the oldest recording is removed only after the new one has been saved. If the partition is almost full, the oldest recording may need to be removed before writing the replacement.
 
 ## Build and installation
 
@@ -134,8 +131,6 @@ The recording and playback subsystems were tested on two ESP32-S3 Mini N16R8 boa
 
 In the documented persistent storage test, eleven recordings of different durations were created. The application removed the first three when the history reached its capacity and retained the eight most recent recordings.
 
-The retained recordings represented 54.28 seconds of audio and 1,737,312 bytes of WAV data, excluding filesystem overhead. Their durations ranged from 3.20 to 13.74 seconds.
-
 The same session verified circular navigation in descending recording order and playback of previously saved files. The recordings were also confirmed to remain available after disconnecting and reconnecting the device's power supply.
 
 The following lines are extracted from the serial monitor during that test. The original firmware log messages are retained in Spanish.
@@ -156,9 +151,9 @@ The current implementation performs recording, playback, and file navigation seq
 
 Silence detection is based on audio signal levels and can be affected by the acoustic environment. Saving a recording can take several seconds depending on its duration.
 
-The eight-file capacity is designed around the configured maximum recording duration and available flash space. When the history occupies nearly all available storage, an interrupted replacement may leave seven valid recordings instead of eight. The remaining recordings are retained. The recorded hardware validation used different-length recordings; it does not establish the worst-case behavior of eight consecutive 30-second files.
+The eight-file capacity is designed around the configured maximum recording duration and available flash space. And the recorded hardware validation used different-length recordings.
 
 ## Author
 
-José Fernando Poblete Cabezas
+José Fernando Poblete Cabezas.
 
