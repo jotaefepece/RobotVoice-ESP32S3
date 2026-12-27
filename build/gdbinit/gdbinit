@@ -1,0 +1,2 @@
+source /home/jfpc/xxESP-IDF/RobotVoice/build/gdbinit/symbols
+source /home/jfpc/xxESP-IDF/RobotVoice/build/gdbinit/connect

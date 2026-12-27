@@ -1,0 +1,886 @@
+Command: /home/jfpc/.espressif/tools/python/v6.0.2/venv/bin/python /home/jfpc/.espressif/v6.0.2/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/jfpc/xxESP-IDF/RobotVoice/build/RobotVoice.elf /home/jfpc/xxESP-IDF/RobotVoice/build/bootloader/bootloader.elf -m '/home/jfpc/.espressif/tools/python/v6.0.2/venv/bin/python' '/home/jfpc/.espressif/v6.0.2/esp-idf/tools/idf.py' '-p' '/dev/ttyACM0'
+[0;32mI (104) esp_image: segment 1: paddr=0001ea58 vaddr=3fc92700 sizeESP-ROM:esp32s3-20210327[0m
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403794fa
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xda0
+load:0x403cb700,len:0x2f54
+entry 0x403c8908
+[0;32mI (24) boot: ESP-IDF v6.0.2 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec  8 2026 18:24:04[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.4[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (43) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 007f0000[0m
+[0;32mI (75) boot:  3 littlefs         Unknown data     01 83 00800000 00800000[0m
+[0;32mI (82) boot: End of partition table[0m
+[0;32mI (85) esp_image: segment 0: paddr=00010020 vaddr=3c030020 size=0ea30h ( 59952) map[0m
+[0;32mI (104) esp_image: segment 1: paddr=0001ea58 vaddr=3fc92700 size=015c0h (  5568) load[0m
+[0;32mI (105) esp_image: segment 2: paddr=00020020 vaddr=42000020 size=25fc0h (155584) map[0m
+[0;32mI (136) esp_image: segment 3: paddr=00045fe8 vaddr=3fc93cc0 size=02118h (  8472) load[0m
+[0;32mI (138) esp_image: segment 4: paddr=00048108 vaddr=40374000 size=0e610h ( 58896) load[0m
+[0;32mI (153) esp_image: segment 5: paddr=00056720 vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (160) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (160) boot: Disabling RNG early entropy source...[0m
+[0;32mI (171) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (171) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (172) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (174) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (178) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (182) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (186) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (191) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (196) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (201) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (206) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (210) MSPI Timing: Enter psram timing tuning[0m
+[0;32mI (215) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (218) esp_psram: Speed: 80MHz[0m
+[0;32mI (221) cpu_start: Multicore app[0m
+[0;32mI (650) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (658) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (659) cpu_start: Pro cpu start user code[0m
+[0;32mI (659) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (660) app_init: Application information:[0m
+[0;32mI (664) app_init: Project name:     RobotVoice[0m
+[0;32mI (668) app_init: App version:      1[0m
+[0;32mI (672) app_init: Compile time:     Dec 26 2026 18:42:41[0m
+[0;32mI (677) app_init: ELF file SHA256:  655a9856a...[0m
+[0;32mI (681) app_init: ESP-IDF:          v6.0.2[0m
+[0;32mI (685) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (689) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (693) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (697) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (703) heap_init: At 3FC96A30 len 00052CE0 (331 KiB): RAM[0m
+[0;32mI (708) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (713) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (718) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (724) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (731) spi_flash: detected chip: generic[0m
+[0;32mI (734) spi_flash: flash io: dio[0m
+[0;32mI (737) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (743) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (750) main_task: Started on CPU0[0m
+[0;32mI (750) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (760) main_task: Calling app_main()[0m
+[0;32mI (760) RobotVoice: Iniciando RobotVoice[0m
+[0;32mI (770) Storage: NVS inicializada correctamente[0m
+[0;32mI (780) Storage: LittleFS montado correctamente[0m
+[0;32mI (780) Storage: Capacidad: 8388608 bytes[0m
+[0;32mI (780) Storage: Utilizado: 8192 bytes[0m
+[0;32mI (780) Storage: Disponible: 8380416 bytes[0m
+[0;32mI (790) Storage: Archivo persistente encontrado[0m
+[0;32mI (790) Storage: Contenido: RobotVoice Storage OK[0m
+[0;32mI (800) Storage: Test LittleFS exitoso[0m
+[0;32mI (810) Storage: Contador NVS: 45[0m
+[0;32mI (810) AudioFile: Recuperados 0 audios persistentes[0m
+[0;32mI (810) AudioFile: Sin grabaciones[0m
+[0;32mI (810) AudioPlayer: I2S1 inicializado[0m
+[0;32mI (810) AudioRecorder: I2S0 inicializado[0m
+[0;32mI (820) Buttons: Tres botones inicializados: GPIO 2, 5, 41[0m
+[0;32mI (820) RobotVoice: Sistema preparado[0m
+[0;32mI (8830) RobotVoice: Prepararse para grabar[0m
+[0;32mI (8830) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (10830) AudioPlayer: Tono finalizado[0m
+[0;32mI (12030) AudioRecorder: Esperando actividad vocal[0m
+[0;32mI (12050) AudioRecorder: RMS: 3544.0 | Umbral: 1500.0[0m
+[0;32mI (12080) AudioRecorder: RMS: 2949.0 | Umbral: 1500.0[0m
+[0;32mI (12090) AudioRecorder: RMS: 3130.1 | Umbral: 1500.0[0m
+[0;32mI (12110) AudioRecorder: RMS: 2991.8 | Umbral: 1500.0[0m
+[0;32mI (12140) AudioRecorder: RMS: 2916.9 | Umbral: 1500.0[0m
+[0;32mI (12150) AudioRecorder: RMS: 2360.9 | Umbral: 1500.0[0m
+[0;32mI (12170) AudioRecorder: RMS: 1780.9 | Umbral: 1500.0[0m
+[0;32mI (12200) AudioRecorder: RMS: 1738.8 | Umbral: 1500.0[0m
+[0;32mI (12210) AudioRecorder: RMS: 1935.1 | Umbral: 1500.0[0m
+[0;32mI (12230) AudioRecorder: RMS: 1612.6 | Umbral: 1500.0[0m
+[0;32mI (12230) AudioRecorder: Voz confirmada[0m
+[0;32mI (12260) AudioRecorder: RMS: 1288.3 | Umbral: 1500.0[0m
+[0;32mI (12270) AudioRecorder: RMS: 2039.3 | Umbral: 1500.0[0m
+[0;32mI (12290) AudioRecorder: RMS: 3063.0 | Umbral: 1500.0[0m
+[0;32mI (12320) AudioRecorder: RMS: 2142.3 | Umbral: 1500.0[0m
+[0;32mI (12330) AudioRecorder: RMS: 1011.9 | Umbral: 1500.0[0m
+[0;32mI (12350) AudioRecorder: RMS: 1364.4 | Umbral: 1500.0[0m
+[0;32mI (12380) AudioRecorder: RMS: 1792.0 | Umbral: 1500.0[0m
+[0;32mI (12390) AudioRecorder: RMS: 1014.8 | Umbral: 1500.0[0m
+[0;32mI (12410) AudioRecorder: RMS: 302.8 | Umbral: 1500.0[0m
+[0;32mI (12440) AudioRecorder: RMS: 115.5 | Umbral: 1500.0[0m
+[0;32mI (12450) AudioRecorder: RMS: 682.2 | Umbral: 1500.0[0m
+[0;32mI (12470) AudioRecorder: RMS: 1019.3 | Umbral: 1500.0[0m
+[0;32mI (12500) AudioRecorder: RMS: 5902.0 | Umbral: 1500.0[0m
+[0;32mI (12510) AudioRecorder: RMS: 8182.1 | Umbral: 1500.0[0m
+[0;32mI (12530) AudioRecorder: RMS: 8593.8 | Umbral: 1500.0[0m
+[0;32mI (13040) AudioRecorder: RMS: 1794.6 | Umbral: 1500.0[0m
+[0;32mI (13530) AudioRecorder: RMS: 907.3 | Umbral: 1500.0[0m
+[0;32mI (14030) AudioRecorder: RMS: 4025.8 | Umbral: 1500.0[0m
+[0;32mI (14540) AudioRecorder: RMS: 11061.1 | Umbral: 1500.0[0m
+[0;32mI (15030) AudioRecorder: RMS: 4112.1 | Umbral: 1500.0[0m
+[0;32mI (15530) AudioRecorder: RMS: 1064.0 | Umbral: 1500.0[0m
+[0;32mI (16040) AudioRecorder: RMS: 3534.3 | Umbral: 1500.0[0m
+[0;32mI (16530) AudioRecorder: RMS: 825.9 | Umbral: 1500.0[0m
+[0;32mI (17030) AudioRecorder: RMS: 485.7 | Umbral: 1500.0[0m
+[0;32mI (17540) AudioRecorder: RMS: 266.9 | Umbral: 1500.0[0m
+[0;32mI (18030) AudioRecorder: RMS: 220.3 | Umbral: 1500.0[0m
+[0;32mI (18260) AudioRecorder: Grabacion finalizada: Silencio detectado[0m
+[0;32mI (18260) AudioRecorder: Duracion: 6.22 segundos[0m
+[0;32mI (18260) AudioRecorder: Muestras: 99520[0m
+[0;32mI (18260) AudioRecorder: Datos PCM: 199040 bytes[0m
+[0;32mI (20490) AudioFile: Guardado: /littlefs/audio_00000001.wav | 6.22 s | 199084 bytes[0m
+[0;32mI (20490) AudioFile: Seleccion: 1/1 (audio_00000001.wav)[0m
+[0;32mI (20490) RobotVoice: Grabacion disponible en LittleFS[0m
+[0;32mI (20490) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (22500) AudioPlayer: Tono finalizado[0m
+[0;32mI (22700) RobotVoice: Sistema en espera[0m
+[0;32mI (26290) AudioFile: Cargado: /littlefs/audio_00000001.wav | 6.22 segundos[0m
+[0;32mI (26290) RobotVoice: Reproduciendo audio seleccionado[0m
+[0;32mI (26290) AudioPlayer: Reproduciendo PCM[0m
+[0;32mI (32450) AudioPlayer: Reproduccion PCM finalizada[0m
+[0;32mI (32650) RobotVoice: Sistema en espera[0m
+[0;32mI (36630) RobotVoice: Prepararse para grabar[0m
+[0;32mI (36630) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (38630) AudioPlayer: Tono finalizado[0m
+[0;32mI (39830) AudioRecorder: Esperando actividad vocal[0m
+[0;32mI (39850) AudioRecorder: RMS: 1177.8 | Umbral: 1500.0[0m
+[0;32mI (39880) AudioRecorder: RMS: 1049.4 | Umbral: 1500.0[0m
+[0;32mI (39890) AudioRecorder: RMS: 646.0 | Umbral: 1500.0[0m
+[0;32mI (39910) AudioRecorder: RMS: 656.8 | Umbral: 1500.0[0m
+[0;32mI (39940) AudioRecorder: RMS: 976.2 | Umbral: 1500.0[0m
+[0;32mI (39950) AudioRecorder: RMS: 1027.4 | Umbral: 1500.0[0m
+[0;32mI (39970) AudioRecorder: RMS: 932.7 | Umbral: 1500.0[0m
+[0;32mI (40000) AudioRecorder: RMS: 755.3 | Umbral: 1500.0[0m
+[0;32mI (40010) AudioRecorder: RMS: 1280.6 | Umbral: 1500.0[0m
+[0;32mI (40030) AudioRecorder: RMS: 1320.4 | Umbral: 1500.0[0m
+[0;32mI (40060) AudioRecorder: RMS: 3252.5 | Umbral: 1500.0[0m
+[0;32mI (40070) AudioRecorder: RMS: 3609.5 | Umbral: 1500.0[0m
+[0;32mI (40090) AudioRecorder: RMS: 4024.6 | Umbral: 1500.0[0m
+[0;32mI (40120) AudioRecorder: RMS: 3819.4 | Umbral: 1500.0[0m
+[0;32mI (40130) AudioRecorder: RMS: 3492.2 | Umbral: 1500.0[0m
+[0;32mI (40150) AudioRecorder: RMS: 3343.3 | Umbral: 1500.0[0m
+[0;32mI (40180) AudioRecorder: RMS: 3314.5 | Umbral: 1500.0[0m
+[0;32mI (40190) AudioRecorder: RMS: 3765.7 | Umbral: 1500.0[0m
+[0;32mI (40210) AudioRecorder: RMS: 3628.8 | Umbral: 1500.0[0m
+[0;32mI (40240) AudioRecorder: RMS: 3437.3 | Umbral: 1500.0[0m
+[0;32mI (40240) AudioRecorder: Voz confirmada[0m
+[0;32mI (40250) AudioRecorder: RMS: 3261.9 | Umbral: 1500.0[0m
+[0;32mI (40270) AudioRecorder: RMS: 2306.5 | Umbral: 1500.0[0m
+[0;32mI (40300) AudioRecorder: RMS: 1373.1 | Umbral: 1500.0[0m
+[0;32mI (40310) AudioRecorder: RMS: 848.2 | Umbral: 1500.0[0m
+[0;32mI (40330) AudioRecorder: RMS: 1220.1 | Umbral: 1500.0[0m
+[0;32mI (40840) AudioRecorder: RMS: 11773.0 | Umbral: 1500.0[0m
+[0;32mI (41330) AudioRecorder: RMS: 3571.1 | Umbral: 1500.0[0m
+[0;32mI (41830) AudioRecorder: RMS: 3544.9 | Umbral: 1500.0[0m
+[0;32mI (42340) AudioRecorder: RMS: 1960.9 | Umbral: 1500.0[0m
+[0;32mI (42830) AudioRecorder: RMS: 3102.0 | Umbral: 1500.0[0m
+[0;32mI (43330) AudioRecorder: RMS: 3403.3 | Umbral: 1500.0[0m
+[0;32mI (43840) AudioRecorder: RMS: 1430.7 | Umbral: 1500.0[0m
+[0;32mI (44330) AudioRecorder: RMS: 1995.9 | Umbral: 1500.0[0m
+[0;32mI (44830) AudioRecorder: RMS: 1277.0 | Umbral: 1500.0[0m
+[0;32mI (45340) AudioRecorder: RMS: 496.6 | Umbral: 1500.0[0m
+[0;32mI (45830) AudioRecorder: RMS: 456.4 | Umbral: 1500.0[0m
+[0;32mI (46330) AudioRecorder: RMS: 1441.5 | Umbral: 1500.0[0m
+[0;32mI (46840) AudioRecorder: RMS: 2938.7 | Umbral: 1500.0[0m
+[0;32mI (47330) AudioRecorder: RMS: 4943.6 | Umbral: 1500.0[0m
+[0;32mI (47830) AudioRecorder: RMS: 3037.2 | Umbral: 1500.0[0m
+[0;32mI (48340) AudioRecorder: RMS: 1573.8 | Umbral: 1500.0[0m
+[0;32mI (48830) AudioRecorder: RMS: 760.9 | Umbral: 1500.0[0m
+[0;32mI (49330) AudioRecorder: RMS: 319.5 | Umbral: 1500.0[0m
+[0;32mI (49840) AudioRecorder: RMS: 159.4 | Umbral: 1500.0[0m
+[0;32mI (50330) AudioRecorder: RMS: 1405.0 | Umbral: 1500.0[0m
+[0;32mI (50350) AudioRecorder: Grabacion finalizada: Silencio detectado[0m
+[0;32mI (50350) AudioRecorder: Duracion: 10.52 segundos[0m
+[0;32mI (50350) AudioRecorder: Muestras: 168320[0m
+[0;32mI (50350) AudioRecorder: Datos PCM: 336640 bytes[0m
+[0;32mI (54190) AudioFile: Guardado: /littlefs/audio_00000002.wav | 10.52 s | 336684 bytes[0m
+[0;32mI (54190) AudioFile: Seleccion: 1/2 (audio_00000002.wav)[0m
+[0;32mI (54190) RobotVoice: Grabacion disponible en LittleFS[0m
+[0;32mI (54190) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (56210) AudioPlayer: Tono finalizado[0m
+[0;32mI (56410) RobotVoice: Sistema en espera[0m
+[0;32mI (57560) AudioFile: Cargado: /littlefs/audio_00000002.wav | 10.52 segundos[0m
+[0;32mI (57560) RobotVoice: Reproduciendo audio seleccionado[0m
+[0;32mI (57560) AudioPlayer: Reproduciendo PCM[0m
+[0;32mI (68010) AudioPlayer: Reproduccion PCM finalizada[0m
+[0;32mI (68210) RobotVoice: Sistema en espera[0m
+[0;32mI (69930) RobotVoice: Prepararse para grabar[0m
+[0;32mI (69930) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (71930) AudioPlayer: Tono finalizado[0m
+[0;32mI (73130) AudioRecorder: Esperando actividad vocal[0m
+[0;32mI (73150) AudioRecorder: RMS: 1910.5 | Umbral: 1500.0[0m
+[0;32mI (73180) AudioRecorder: RMS: 1734.2 | Umbral: 1500.0[0m
+[0;32mI (73190) AudioRecorder: RMS: 892.2 | Umbral: 1500.0[0m
+[0;32mI (73210) AudioRecorder: RMS: 1474.4 | Umbral: 1500.0[0m
+[0;32mI (73240) AudioRecorder: RMS: 814.2 | Umbral: 1500.0[0m
+[0;32mI (73250) AudioRecorder: RMS: 1164.0 | Umbral: 1500.0[0m
+[0;32mI (73270) AudioRecorder: RMS: 1824.9 | Umbral: 1500.0[0m
+[0;32mI (73300) AudioRecorder: RMS: 2552.6 | Umbral: 1500.0[0m
+[0;32mI (73310) AudioRecorder: RMS: 5075.0 | Umbral: 1500.0[0m
+[0;32mI (73330) AudioRecorder: RMS: 6553.1 | Umbral: 1500.0[0m
+[0;32mI (73360) AudioRecorder: RMS: 6072.0 | Umbral: 1500.0[0m
+[0;32mI (73370) AudioRecorder: RMS: 5298.2 | Umbral: 1500.0[0m
+[0;32mI (73390) AudioRecorder: RMS: 5043.1 | Umbral: 1500.0[0m
+[0;32mI (73420) AudioRecorder: RMS: 6115.1 | Umbral: 1500.0[0m
+[0;32mI (73430) AudioRecorder: RMS: 10864.9 | Umbral: 1500.0[0m
+[0;32mI (73450) AudioRecorder: RMS: 4660.4 | Umbral: 1500.0[0m
+[0;32mI (73450) AudioRecorder: Voz confirmada[0m
+[0;32mI (73480) AudioRecorder: RMS: 3479.6 | Umbral: 1500.0[0m
+[0;32mI (73490) AudioRecorder: RMS: 1166.6 | Umbral: 1500.0[0m
+[0;32mI (73510) AudioRecorder: RMS: 3521.1 | Umbral: 1500.0[0m
+[0;32mI (73540) AudioRecorder: RMS: 8884.3 | Umbral: 1500.0[0m
+[0;32mI (73550) AudioRecorder: RMS: 11266.7 | Umbral: 1500.0[0m
+[0;32mI (73570) AudioRecorder: RMS: 12244.2 | Umbral: 1500.0[0m
+[0;32mI (73600) AudioRecorder: RMS: 14207.4 | Umbral: 1500.0[0m
+[0;32mI (73610) AudioRecorder: RMS: 14109.2 | Umbral: 1500.0[0m
+[0;32mI (73630) AudioRecorder: RMS: 13654.9 | Umbral: 1500.0[0m
+[0;32mI (74140) AudioRecorder: RMS: 9853.0 | Umbral: 1500.0[0m
+[0;32mI (74630) AudioRecorder: RMS: 4003.7 | Umbral: 1500.0[0m
+[0;32mI (75130) AudioRecorder: RMS: 6140.8 | Umbral: 1500.0[0m
+[0;32mI (75640) AudioRecorder: RMS: 17468.5 | Umbral: 1500.0[0m
+[0;32mI (76130) AudioRecorder: RMS: 3476.3 | Umbral: 1500.0[0m
+[0;32mI (76630) AudioRecorder: RMS: 793.8 | Umbral: 1500.0[0m
+[0;32mI (77140) AudioRecorder: RMS: 769.8 | Umbral: 1500.0[0m
+[0;32mI (77630) AudioRecorder: RMS: 744.6 | Umbral: 1500.0[0m
+[0;32mI (78130) AudioRecorder: RMS: 1086.4 | Umbral: 1500.0[0m
+[0;32mI (78640) AudioRecorder: RMS: 384.0 | Umbral: 1500.0[0m
+[0;32mI (79130) AudioRecorder: RMS: 1211.7 | Umbral: 1500.0[0m
+[0;32mI (79630) AudioRecorder: RMS: 520.5 | Umbral: 1500.0[0m
+[0;32mI (80140) AudioRecorder: RMS: 801.5 | Umbral: 1500.0[0m
+[0;32mI (80500) AudioRecorder: Grabacion finalizada: Silencio detectado[0m
+[0;32mI (80500) AudioRecorder: Duracion: 7.36 segundos[0m
+[0;32mI (80500) AudioRecorder: Muestras: 117760[0m
+[0;32mI (80500) AudioRecorder: Datos PCM: 235520 bytes[0m
+[0;32mI (83350) AudioFile: Guardado: /littlefs/audio_00000003.wav | 7.36 s | 235564 bytes[0m
+[0;32mI (83350) AudioFile: Seleccion: 1/3 (audio_00000003.wav)[0m
+[0;32mI (83350) RobotVoice: Grabacion disponible en LittleFS[0m
+[0;32mI (83360) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (85370) AudioPlayer: Tono finalizado[0m
+[0;32mI (85570) RobotVoice: Sistema en espera[0m
+[0;32mI (91210) AudioFile: Cargado: /littlefs/audio_00000003.wav | 7.36 segundos[0m
+[0;32mI (91210) RobotVoice: Reproduciendo audio seleccionado[0m
+[0;32mI (91220) AudioPlayer: Reproduciendo PCM[0m
+[0;32mI (98520) AudioPlayer: Reproduccion PCM finalizada[0m
+[0;32mI (98720) RobotVoice: Sistema en espera[0m
+[0;32mI (105000) AudioFile: Seleccion: 2/3 (audio_00000002.wav)[0m
+[0;32mI (105000) AudioPlayer: Reproduciendo tono: 880 Hz[0m
+[0;32mI (105090) AudioPlayer: Tono finalizado[0m
+[0;32mI (105290) RobotVoice: Sistema en espera[0m
+[0;32mI (109080) AudioFile: Cargado: /littlefs/audio_00000002.wav | 10.52 segundos[0m
+[0;32mI (109080) RobotVoice: Reproduciendo audio seleccionado[0m
+[0;32mI (109080) AudioPlayer: Reproduciendo PCM[0m
+[0;32mI (119540) AudioPlayer: Reproduccion PCM finalizada[0m
+[0;32mI (119740) RobotVoice: Sistema en espera[0m
+[0;32mI (121500) AudioFile: Seleccion: 3/3 (audio_00000001.wav)[0m
+[0;32mI (121500) AudioPlayer: Reproduciendo tono: 880 Hz[0m
+[0;32mI (121590) AudioPlayer: Tono finalizado[0m
+[0;32mI (121790) RobotVoice: Sistema en espera[0m
+[0;32mI (124980) AudioFile: Cargado: /littlefs/audio_00000001.wav | 6.22 segundos[0m
+[0;32mI (124980) RobotVoice: Reproduciendo audio seleccionado[0m
+[0;32mI (124980) AudioPlayer: Reproduciendo PCM[0m
+[0;32mI (131150) AudioPlayer: Reproduccion PCM finalizada[0m
+[0;32mI (131350) RobotVoice: Sistema en espera[0m
+[0;32mI (131870) RobotVoice: Prepararse para grabar[0m
+[0;32mI (131870) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (133860) AudioPlayer: Tono finalizado[0m
+[0;32mI (135060) AudioRecorder: Esperando actividad vocal[0m
+[0;32mI (135080) AudioRecorder: RMS: 1177.9 | Umbral: 1500.0[0m
+[0;32mI (135110) AudioRecorder: RMS: 582.2 | Umbral: 1500.0[0m
+[0;32mI (135120) AudioRecorder: RMS: 1286.7 | Umbral: 1500.0[0m
+[0;32mI (135140) AudioRecorder: RMS: 1364.4 | Umbral: 1500.0[0m
+[0;32mI (135170) AudioRecorder: RMS: 858.6 | Umbral: 1500.0[0m
+[0;32mI (135180) AudioRecorder: RMS: 373.3 | Umbral: 1500.0[0m
+[0;32mI (135200) AudioRecorder: RMS: 770.0 | Umbral: 1500.0[0m
+[0;32mI (135230) AudioRecorder: RMS: 1912.8 | Umbral: 1500.0[0m
+[0;32mI (135240) AudioRecorder: RMS: 3044.2 | Umbral: 1500.0[0m
+[0;32mI (135260) AudioRecorder: RMS: 3162.2 | Umbral: 1500.0[0m
+[0;32mI (135290) AudioRecorder: RMS: 2650.2 | Umbral: 1500.0[0m
+[0;32mI (135300) AudioRecorder: RMS: 1721.9 | Umbral: 1500.0[0m
+[0;32mI (135320) AudioRecorder: RMS: 1028.3 | Umbral: 1500.0[0m
+[0;32mI (135350) AudioRecorder: RMS: 738.0 | Umbral: 1500.0[0m
+[0;32mI (135360) AudioRecorder: RMS: 1704.2 | Umbral: 1500.0[0m
+[0;32mI (135380) AudioRecorder: RMS: 2140.6 | Umbral: 1500.0[0m
+[0;32mI (135410) AudioRecorder: RMS: 2046.6 | Umbral: 1500.0[0m
+[0;32mI (135420) AudioRecorder: RMS: 1796.3 | Umbral: 1500.0[0m
+[0;32mI (135440) AudioRecorder: RMS: 1819.8 | Umbral: 1500.0[0m
+[0;32mI (135470) AudioRecorder: RMS: 1943.4 | Umbral: 1500.0[0m
+[0;32mI (135480) AudioRecorder: RMS: 2452.2 | Umbral: 1500.0[0m
+[0;32mI (135500) AudioRecorder: RMS: 2626.7 | Umbral: 1500.0[0m
+[0;32mI (135530) AudioRecorder: RMS: 2873.4 | Umbral: 1500.0[0m
+[0;32mI (135540) AudioRecorder: RMS: 2534.8 | Umbral: 1500.0[0m
+[0;32mI (135540) AudioRecorder: Voz confirmada[0m
+[0;32mI (135560) AudioRecorder: RMS: 1731.2 | Umbral: 1500.0[0m
+[0;32mI (136070) AudioRecorder: RMS: 11048.6 | Umbral: 1500.0[0m
+[0;32mI (136560) AudioRecorder: RMS: 8910.6 | Umbral: 1500.0[0m
+[0;32mI (137060) AudioRecorder: RMS: 10371.6 | Umbral: 1500.0[0m
+[0;32mI (137570) AudioRecorder: RMS: 4934.9 | Umbral: 1500.0[0m
+[0;32mI (138060) AudioRecorder: RMS: 1932.8 | Umbral: 1500.0[0m
+[0;32mI (138560) AudioRecorder: RMS: 9436.8 | Umbral: 1500.0[0m
+[0;32mI (139070) AudioRecorder: RMS: 1748.7 | Umbral: 1500.0[0m
+[0;32mI (139560) AudioRecorder: RMS: 13871.7 | Umbral: 1500.0[0m
+[0;32mI (140060) AudioRecorder: RMS: 10707.3 | Umbral: 1500.0[0m
+[0;32mI (140570) AudioRecorder: RMS: 354.1 | Umbral: 1500.0[0m
+[0;32mI (141060) AudioRecorder: RMS: 4808.0 | Umbral: 1500.0[0m
+[0;32mI (141560) AudioRecorder: RMS: 1716.5 | Umbral: 1500.0[0m
+[0;32mI (142070) AudioRecorder: RMS: 950.3 | Umbral: 1500.0[0m
+[0;32mI (142560) AudioRecorder: RMS: 664.2 | Umbral: 1500.0[0m
+[0;32mI (143060) AudioRecorder: RMS: 263.8 | Umbral: 1500.0[0m
+[0;32mI (143570) AudioRecorder: RMS: 343.1 | Umbral: 1500.0[0m
+[0;32mI (144060) AudioRecorder: RMS: 814.0 | Umbral: 1500.0[0m
+[0;32mI (144560) AudioRecorder: RMS: 2150.1 | Umbral: 1500.0[0m
+[0;32mI (145070) AudioRecorder: RMS: 1140.9 | Umbral: 1500.0[0m
+[0;32mI (145560) AudioRecorder: RMS: 877.3 | Umbral: 1500.0[0m
+[0;32mI (146060) AudioRecorder: RMS: 253.3 | Umbral: 1500.0[0m
+[0;32mI (146570) AudioRecorder: RMS: 1348.1 | Umbral: 1500.0[0m
+[0;32mI (147060) AudioRecorder: RMS: 717.7 | Umbral: 1500.0[0m
+[0;32mI (147560) AudioRecorder: RMS: 948.9 | Umbral: 1500.0[0m
+[0;32mI (148070) AudioRecorder: RMS: 654.0 | Umbral: 1500.0[0m
+[0;32mI (148560) AudioRecorder: RMS: 795.7 | Umbral: 1500.0[0m
+[0;32mI (148800) AudioRecorder: Grabacion finalizada: Silencio detectado[0m
+[0;32mI (148800) AudioRecorder: Duracion: 13.74 segundos[0m
+[0;32mI (148800) AudioRecorder: Muestras: 219840[0m
+[0;32mI (148800) AudioRecorder: Datos PCM: 439680 bytes[0m
+[0;32mI (154730) AudioFile: Guardado: /littlefs/audio_00000004.wav | 13.74 s | 439724 bytes[0m
+[0;32mI (154730) AudioFile: Seleccion: 1/4 (audio_00000004.wav)[0m
+[0;32mI (154730) RobotVoice: Grabacion disponible en LittleFS[0m
+[0;32mI (154730) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (156740) AudioPlayer: Tono finalizado[0m
+[0;32mI (156940) RobotVoice: Sistema en espera[0m
+[0;32mI (165770) AudioFile: Cargado: /littlefs/audio_00000004.wav | 13.74 segundos[0m
+[0;32mI (165770) RobotVoice: Reproduciendo audio seleccionado[0m
+[0;32mI (165770) AudioPlayer: Reproduciendo PCM[0m
+[0;32mI (179450) AudioPlayer: Reproduccion PCM finalizada[0m
+[0;32mI (179650) RobotVoice: Sistema en espera[0m
+[0;32mI (185990) RobotVoice: Prepararse para grabar[0m
+[0;32mI (185990) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (187980) AudioPlayer: Tono finalizado[0m
+[0;32mI (189180) AudioRecorder: Esperando actividad vocal[0m
+[0;32mI (189200) AudioRecorder: RMS: 1520.4 | Umbral: 1500.0[0m
+[0;32mI (189230) AudioRecorder: RMS: 3466.2 | Umbral: 1500.0[0m
+[0;32mI (189240) AudioRecorder: RMS: 10196.5 | Umbral: 1500.0[0m
+[0;32mI (189260) AudioRecorder: RMS: 3782.8 | Umbral: 1500.0[0m
+[0;32mI (189290) AudioRecorder: RMS: 5772.6 | Umbral: 1500.0[0m
+[0;32mI (189300) AudioRecorder: RMS: 12883.5 | Umbral: 1500.0[0m
+[0;32mI (189320) AudioRecorder: RMS: 11329.7 | Umbral: 1500.0[0m
+[0;32mI (189350) AudioRecorder: RMS: 8313.0 | Umbral: 1500.0[0m
+[0;32mI (189360) AudioRecorder: RMS: 10865.3 | Umbral: 1500.0[0m
+[0;32mI (189380) AudioRecorder: RMS: 14970.9 | Umbral: 1500.0[0m
+[0;32mI (189380) AudioRecorder: Voz confirmada[0m
+[0;32mI (189410) AudioRecorder: RMS: 20529.9 | Umbral: 1500.0[0m
+[0;32mI (189420) AudioRecorder: RMS: 20302.6 | Umbral: 1500.0[0m
+[0;32mI (189440) AudioRecorder: RMS: 19557.0 | Umbral: 1500.0[0m
+[0;32mI (189470) AudioRecorder: RMS: 17775.0 | Umbral: 1500.0[0m
+[0;32mI (189480) AudioRecorder: RMS: 15837.2 | Umbral: 1500.0[0m
+[0;32mI (189500) AudioRecorder: RMS: 13056.8 | Umbral: 1500.0[0m
+[0;32mI (189530) AudioRecorder: RMS: 10347.0 | Umbral: 1500.0[0m
+[0;32mI (189540) AudioRecorder: RMS: 8647.6 | Umbral: 1500.0[0m
+[0;32mI (189560) AudioRecorder: RMS: 5511.5 | Umbral: 1500.0[0m
+[0;32mI (189590) AudioRecorder: RMS: 5464.8 | Umbral: 1500.0[0m
+[0;32mI (189600) AudioRecorder: RMS: 6423.9 | Umbral: 1500.0[0m
+[0;32mI (189620) AudioRecorder: RMS: 7908.2 | Umbral: 1500.0[0m
+[0;32mI (189650) AudioRecorder: RMS: 8618.8 | Umbral: 1500.0[0m
+[0;32mI (189660) AudioRecorder: RMS: 9023.7 | Umbral: 1500.0[0m
+[0;32mI (189680) AudioRecorder: RMS: 9464.5 | Umbral: 1500.0[0m
+[0;32mI (190190) AudioRecorder: RMS: 16501.4 | Umbral: 1500.0[0m
+[0;32mI (190680) AudioRecorder: RMS: 3466.5 | Umbral: 1500.0[0m
+[0;32mI (191180) AudioRecorder: RMS: 3417.7 | Umbral: 1500.0[0m
+[0;32mI (191690) AudioRecorder: RMS: 3133.5 | Umbral: 1500.0[0m
+[0;32mI (192180) AudioRecorder: RMS: 417.1 | Umbral: 1500.0[0m
+[0;32mI (192680) AudioRecorder: RMS: 304.8 | Umbral: 1500.0[0m
+[0;32mI (193190) AudioRecorder: RMS: 331.3 | Umbral: 1500.0[0m
+[0;32mI (193680) AudioRecorder: RMS: 455.1 | Umbral: 1500.0[0m
+[0;32mI (193880) AudioRecorder: Grabacion finalizada: Silencio detectado[0m
+[0;32mI (193880) AudioRecorder: Duracion: 4.70 segundos[0m
+[0;32mI (193880) AudioRecorder: Muestras: 75200[0m
+[0;32mI (193880) AudioRecorder: Datos PCM: 150400 bytes[0m
+[0;32mI (196020) AudioFile: Guardado: /littlefs/audio_00000005.wav | 4.70 s | 150444 bytes[0m
+[0;32mI (196020) AudioFile: Seleccion: 1/5 (audio_00000005.wav)[0m
+[0;32mI (196020) RobotVoice: Grabacion disponible en LittleFS[0m
+[0;32mI (196020) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (198030) AudioPlayer: Tono finalizado[0m
+[0;32mI (198230) RobotVoice: Sistema en espera[0m
+[0;32mI (200490) RobotVoice: Prepararse para grabar[0m
+[0;32mI (200490) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (202490) AudioPlayer: Tono finalizado[0m
+[0;32mI (203690) AudioRecorder: Esperando actividad vocal[0m
+[0;32mI (203710) AudioRecorder: RMS: 1051.8 | Umbral: 1500.0[0m
+[0;32mI (203740) AudioRecorder: RMS: 604.4 | Umbral: 1500.0[0m
+[0;32mI (203750) AudioRecorder: RMS: 329.4 | Umbral: 1500.0[0m
+[0;32mI (203770) AudioRecorder: RMS: 497.2 | Umbral: 1500.0[0m
+[0;32mI (203800) AudioRecorder: RMS: 839.3 | Umbral: 1500.0[0m
+[0;32mI (203810) AudioRecorder: RMS: 1261.3 | Umbral: 1500.0[0m
+[0;32mI (203830) AudioRecorder: RMS: 1287.8 | Umbral: 1500.0[0m
+[0;32mI (203860) AudioRecorder: RMS: 1169.4 | Umbral: 1500.0[0m
+[0;32mI (203870) AudioRecorder: RMS: 936.4 | Umbral: 1500.0[0m
+[0;32mI (203890) AudioRecorder: RMS: 1053.4 | Umbral: 1500.0[0m
+[0;32mI (203920) AudioRecorder: RMS: 1723.0 | Umbral: 1500.0[0m
+[0;32mI (203930) AudioRecorder: RMS: 2077.3 | Umbral: 1500.0[0m
+[0;32mI (203950) AudioRecorder: RMS: 2161.8 | Umbral: 1500.0[0m
+[0;32mI (203980) AudioRecorder: RMS: 1718.8 | Umbral: 1500.0[0m
+[0;32mI (203990) AudioRecorder: RMS: 821.8 | Umbral: 1500.0[0m
+[0;32mI (204010) AudioRecorder: RMS: 806.9 | Umbral: 1500.0[0m
+[0;32mI (204040) AudioRecorder: RMS: 1304.2 | Umbral: 1500.0[0m
+[0;32mI (204050) AudioRecorder: RMS: 2244.0 | Umbral: 1500.0[0m
+[0;32mI (204070) AudioRecorder: RMS: 2336.8 | Umbral: 1500.0[0m
+[0;32mI (204100) AudioRecorder: RMS: 1747.0 | Umbral: 1500.0[0m
+[0;32mI (204110) AudioRecorder: RMS: 1501.2 | Umbral: 1500.0[0m
+[0;32mI (204130) AudioRecorder: RMS: 721.8 | Umbral: 1500.0[0m
+[0;32mI (204160) AudioRecorder: RMS: 484.4 | Umbral: 1500.0[0m
+[0;32mI (204170) AudioRecorder: RMS: 334.5 | Umbral: 1500.0[0m
+[0;32mI (204190) AudioRecorder: RMS: 516.4 | Umbral: 1500.0[0m
+[0;32mI (204530) AudioRecorder: Voz confirmada[0m
+[0;32mI (204700) AudioRecorder: RMS: 6208.3 | Umbral: 1500.0[0m
+[0;32mI (205190) AudioRecorder: RMS: 6507.7 | Umbral: 1500.0[0m
+[0;32mI (205690) AudioRecorder: RMS: 915.6 | Umbral: 1500.0[0m
+[0;32mI (206200) AudioRecorder: RMS: 3672.4 | Umbral: 1500.0[0m
+[0;32mI (206690) AudioRecorder: RMS: 1234.1 | Umbral: 1500.0[0m
+[0;32mI (207190) AudioRecorder: RMS: 5732.2 | Umbral: 1500.0[0m
+[0;32mI (207700) AudioRecorder: RMS: 1782.2 | Umbral: 1500.0[0m
+[0;32mI (208190) AudioRecorder: RMS: 3753.2 | Umbral: 1500.0[0m
+[0;32mI (208690) AudioRecorder: RMS: 910.2 | Umbral: 1500.0[0m
+[0;32mI (209200) AudioRecorder: RMS: 337.7 | Umbral: 1500.0[0m
+[0;32mI (209690) AudioRecorder: RMS: 220.8 | Umbral: 1500.0[0m
+[0;32mI (210190) AudioRecorder: RMS: 447.7 | Umbral: 1500.0[0m
+[0;32mI (210640) AudioRecorder: Grabacion finalizada: Silencio detectado[0m
+[0;32mI (210640) AudioRecorder: Duracion: 6.94 segundos[0m
+[0;32mI (210640) AudioRecorder: Muestras: 111040[0m
+[0;32mI (210640) AudioRecorder: Datos PCM: 222080 bytes[0m
+[0;32mI (213190) AudioFile: Guardado: /littlefs/audio_00000006.wav | 6.94 s | 222124 bytes[0m
+[0;32mI (213190) AudioFile: Seleccion: 1/6 (audio_00000006.wav)[0m
+[0;32mI (213190) RobotVoice: Grabacion disponible en LittleFS[0m
+[0;32mI (213190) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (215210) AudioPlayer: Tono finalizado[0m
+[0;32mI (215410) RobotVoice: Sistema en espera[0m
+[0;32mI (232490) AudioFile: Cargado: /littlefs/audio_00000006.wav | 6.94 segundos[0m
+[0;32mI (232490) RobotVoice: Reproduciendo audio seleccionado[0m
+[0;32mI (232490) AudioPlayer: Reproduciendo PCM[0m
+[0;32mI (239370) AudioPlayer: Reproduccion PCM finalizada[0m
+[0;32mI (239570) RobotVoice: Sistema en espera[0m
+[0;32mI (240490) AudioFile: Seleccion: 2/6 (audio_00000005.wav)[0m
+[0;32mI (240490) AudioPlayer: Reproduciendo tono: 880 Hz[0m
+[0;32mI (240590) AudioPlayer: Tono finalizado[0m
+[0;32mI (240790) RobotVoice: Sistema en espera[0m
+[0;32mI (244030) AudioFile: Seleccion: 3/6 (audio_00000004.wav)[0m
+[0;32mI (244030) AudioPlayer: Reproduciendo tono: 880 Hz[0m
+[0;32mI (244130) AudioPlayer: Tono finalizado[0m
+[0;32mI (244330) RobotVoice: Sistema en espera[0m
+[0;32mI (245850) AudioFile: Seleccion: 4/6 (audio_00000003.wav)[0m
+[0;32mI (245850) AudioPlayer: Reproduciendo tono: 880 Hz[0m
+[0;32mI (245940) AudioPlayer: Tono finalizado[0m
+[0;32mI (246140) RobotVoice: Sistema en espera[0m
+[0;32mI (247340) AudioFile: Seleccion: 5/6 (audio_00000002.wav)[0m
+[0;32mI (247340) AudioPlayer: Reproduciendo tono: 880 Hz[0m
+[0;32mI (247430) AudioPlayer: Tono finalizado[0m
+[0;32mI (247630) RobotVoice: Sistema en espera[0m
+[0;32mI (252270) AudioFile: Cargado: /littlefs/audio_00000002.wav | 10.52 segundos[0m
+[0;32mI (252270) RobotVoice: Reproduciendo audio seleccionado[0m
+[0;32mI (252270) AudioPlayer: Reproduciendo PCM[0m
+[0;32mI (262730) AudioPlayer: Reproduccion PCM finalizada[0m
+[0;32mI (262930) RobotVoice: Sistema en espera[0m
+[0;32mI (265250) RobotVoice: Prepararse para grabar[0m
+[0;32mI (265250) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (267240) AudioPlayer: Tono finalizado[0m
+[0;32mI (268440) AudioRecorder: Esperando actividad vocal[0m
+[0;32mI (268460) AudioRecorder: RMS: 1863.8 | Umbral: 1500.0[0m
+[0;32mI (268490) AudioRecorder: RMS: 4455.8 | Umbral: 1500.0[0m
+[0;32mI (268500) AudioRecorder: RMS: 4532.3 | Umbral: 1500.0[0m
+[0;32mI (268520) AudioRecorder: RMS: 4447.7 | Umbral: 1500.0[0m
+[0;32mI (268550) AudioRecorder: RMS: 2370.3 | Umbral: 1500.0[0m
+[0;32mI (268560) AudioRecorder: RMS: 574.0 | Umbral: 1500.0[0m
+[0;32mI (268580) AudioRecorder: RMS: 762.2 | Umbral: 1500.0[0m
+[0;32mI (268610) AudioRecorder: RMS: 1191.5 | Umbral: 1500.0[0m
+[0;32mI (268620) AudioRecorder: RMS: 816.5 | Umbral: 1500.0[0m
+[0;32mI (268640) AudioRecorder: RMS: 3007.6 | Umbral: 1500.0[0m
+[0;32mI (268670) AudioRecorder: RMS: 4408.6 | Umbral: 1500.0[0m
+[0;32mI (268680) AudioRecorder: RMS: 4393.8 | Umbral: 1500.0[0m
+[0;32mI (268700) AudioRecorder: RMS: 4273.8 | Umbral: 1500.0[0m
+[0;32mI (268730) AudioRecorder: RMS: 4861.3 | Umbral: 1500.0[0m
+[0;32mI (268740) AudioRecorder: RMS: 5020.9 | Umbral: 1500.0[0m
+[0;32mI (268760) AudioRecorder: RMS: 6226.3 | Umbral: 1500.0[0m
+[0;32mI (268790) AudioRecorder: RMS: 6797.4 | Umbral: 1500.0[0m
+[0;32mI (268800) AudioRecorder: RMS: 6426.0 | Umbral: 1500.0[0m
+[0;32mI (268820) AudioRecorder: RMS: 6416.7 | Umbral: 1500.0[0m
+[0;32mI (268820) AudioRecorder: Voz confirmada[0m
+[0;32mI (268850) AudioRecorder: RMS: 6236.5 | Umbral: 1500.0[0m
+[0;32mI (268860) AudioRecorder: RMS: 6296.2 | Umbral: 1500.0[0m
+[0;32mI (268880) AudioRecorder: RMS: 5342.2 | Umbral: 1500.0[0m
+[0;32mI (268910) AudioRecorder: RMS: 1480.4 | Umbral: 1500.0[0m
+[0;32mI (268920) AudioRecorder: RMS: 822.3 | Umbral: 1500.0[0m
+[0;32mI (268940) AudioRecorder: RMS: 834.1 | Umbral: 1500.0[0m
+[0;32mI (269450) AudioRecorder: RMS: 1319.9 | Umbral: 1500.0[0m
+[0;32mI (269940) AudioRecorder: RMS: 4125.2 | Umbral: 1500.0[0m
+[0;32mI (270440) AudioRecorder: RMS: 6033.3 | Umbral: 1500.0[0m
+[0;32mI (270950) AudioRecorder: RMS: 2731.9 | Umbral: 1500.0[0m
+[0;32mI (271440) AudioRecorder: RMS: 2023.3 | Umbral: 1500.0[0m
+[0;32mI (271940) AudioRecorder: RMS: 1754.6 | Umbral: 1500.0[0m
+[0;32mI (272450) AudioRecorder: RMS: 1182.3 | Umbral: 1500.0[0m
+[0;32mI (272940) AudioRecorder: RMS: 254.5 | Umbral: 1500.0[0m
+[0;32mI (273440) AudioRecorder: RMS: 226.4 | Umbral: 1500.0[0m
+[0;32mI (273530) AudioRecorder: Grabacion finalizada: Silencio detectado[0m
+[0;32mI (273530) AudioRecorder: Duracion: 5.08 segundos[0m
+[0;32mI (273530) AudioRecorder: Muestras: 81280[0m
+[0;32mI (273530) AudioRecorder: Datos PCM: 162560 bytes[0m
+[0;32mI (275570) AudioFile: Guardado: /littlefs/audio_00000007.wav | 5.08 s | 162604 bytes[0m
+[0;32mI (275570) AudioFile: Seleccion: 1/7 (audio_00000007.wav)[0m
+[0;32mI (275570) RobotVoice: Grabacion disponible en LittleFS[0m
+[0;32mI (275570) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (277580) AudioPlayer: Tono finalizado[0m
+[0;32mI (277780) RobotVoice: Sistema en espera[0m
+[0;32mI (279420) RobotVoice: Prepararse para grabar[0m
+[0;32mI (279420) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (281420) AudioPlayer: Tono finalizado[0m
+[0;32mI (282620) AudioRecorder: Esperando actividad vocal[0m
+[0;32mI (282640) AudioRecorder: RMS: 4414.1 | Umbral: 1500.0[0m
+[0;32mI (282670) AudioRecorder: RMS: 4184.3 | Umbral: 1500.0[0m
+[0;32mI (282680) AudioRecorder: RMS: 3469.7 | Umbral: 1500.0[0m
+[0;32mI (282700) AudioRecorder: RMS: 3332.0 | Umbral: 1500.0[0m
+[0;32mI (282730) AudioRecorder: RMS: 2097.6 | Umbral: 1500.0[0m
+[0;32mI (282740) AudioRecorder: RMS: 2217.2 | Umbral: 1500.0[0m
+[0;32mI (282760) AudioRecorder: RMS: 2815.7 | Umbral: 1500.0[0m
+[0;32mI (282790) AudioRecorder: RMS: 2564.4 | Umbral: 1500.0[0m
+[0;32mI (282800) AudioRecorder: RMS: 1312.4 | Umbral: 1500.0[0m
+[0;32mI (282820) AudioRecorder: RMS: 1378.5 | Umbral: 1500.0[0m
+[0;32mI (282850) AudioRecorder: RMS: 3617.6 | Umbral: 1500.0[0m
+[0;32mI (282860) AudioRecorder: RMS: 4185.5 | Umbral: 1500.0[0m
+[0;32mI (282880) AudioRecorder: RMS: 4427.4 | Umbral: 1500.0[0m
+[0;32mI (282910) AudioRecorder: RMS: 3966.6 | Umbral: 1500.0[0m
+[0;32mI (282920) AudioRecorder: RMS: 3989.8 | Umbral: 1500.0[0m
+[0;32mI (282940) AudioRecorder: RMS: 3978.2 | Umbral: 1500.0[0m
+[0;32mI (282970) AudioRecorder: RMS: 4165.5 | Umbral: 1500.0[0m
+[0;32mI (282980) AudioRecorder: RMS: 3507.3 | Umbral: 1500.0[0m
+[0;32mI (283000) AudioRecorder: RMS: 2931.0 | Umbral: 1500.0[0m
+[0;32mI (283030) AudioRecorder: RMS: 1636.5 | Umbral: 1500.0[0m
+[0;32mI (283030) AudioRecorder: Voz confirmada[0m
+[0;32mI (283040) AudioRecorder: RMS: 771.9 | Umbral: 1500.0[0m
+[0;32mI (283060) AudioRecorder: RMS: 1249.6 | Umbral: 1500.0[0m
+[0;32mI (283090) AudioRecorder: RMS: 2267.1 | Umbral: 1500.0[0m
+[0;32mI (283100) AudioRecorder: RMS: 1423.3 | Umbral: 1500.0[0m
+[0;32mI (283120) AudioRecorder: RMS: 2537.1 | Umbral: 1500.0[0m
+[0;32mI (283630) AudioRecorder: RMS: 2023.0 | Umbral: 1500.0[0m
+[0;32mI (284120) AudioRecorder: RMS: 1125.6 | Umbral: 1500.0[0m
+[0;32mI (284620) AudioRecorder: RMS: 787.0 | Umbral: 1500.0[0m
+[0;32mI (285130) AudioRecorder: RMS: 168.3 | Umbral: 1500.0[0m
+[0;32mI (285620) AudioRecorder: RMS: 741.8 | Umbral: 1500.0[0m
+[0;32mI (285820) AudioRecorder: Grabacion finalizada: Silencio detectado[0m
+[0;32mI (285820) AudioRecorder: Duracion: 3.20 segundos[0m
+[0;32mI (285820) AudioRecorder: Muestras: 51200[0m
+[0;32mI (285820) AudioRecorder: Datos PCM: 102400 bytes[0m
+[0;32mI (287390) AudioFile: Guardado: /littlefs/audio_00000008.wav | 3.20 s | 102444 bytes[0m
+[0;32mI (287390) AudioFile: Seleccion: 1/8 (audio_00000008.wav)[0m
+[0;32mI (287400) RobotVoice: Grabacion disponible en LittleFS[0m
+[0;32mI (287400) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (289410) AudioPlayer: Tono finalizado[0m
+[0;32mI (289610) RobotVoice: Sistema en espera[0m
+[0;32mI (291090) RobotVoice: Prepararse para grabar[0m
+[0;32mI (291090) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (293090) AudioPlayer: Tono finalizado[0m
+[0;32mI (294290) AudioRecorder: Esperando actividad vocal[0m
+[0;32mI (294310) AudioRecorder: RMS: 5027.7 | Umbral: 1500.0[0m
+[0;32mI (294340) AudioRecorder: RMS: 5427.3 | Umbral: 1500.0[0m
+[0;32mI (294350) AudioRecorder: RMS: 5023.2 | Umbral: 1500.0[0m
+[0;32mI (294370) AudioRecorder: RMS: 5551.4 | Umbral: 1500.0[0m
+[0;32mI (294400) AudioRecorder: RMS: 5207.1 | Umbral: 1500.0[0m
+[0;32mI (294410) AudioRecorder: RMS: 5667.4 | Umbral: 1500.0[0m
+[0;32mI (294430) AudioRecorder: RMS: 5783.4 | Umbral: 1500.0[0m
+[0;32mI (294460) AudioRecorder: RMS: 5829.3 | Umbral: 1500.0[0m
+[0;32mI (294470) AudioRecorder: RMS: 5263.9 | Umbral: 1500.0[0m
+[0;32mI (294490) AudioRecorder: RMS: 5001.7 | Umbral: 1500.0[0m
+[0;32mI (294490) AudioRecorder: Voz confirmada[0m
+[0;32mI (294520) AudioRecorder: RMS: 4696.4 | Umbral: 1500.0[0m
+[0;32mI (294530) AudioRecorder: RMS: 4272.0 | Umbral: 1500.0[0m
+[0;32mI (294550) AudioRecorder: RMS: 3776.3 | Umbral: 1500.0[0m
+[0;32mI (294580) AudioRecorder: RMS: 3808.4 | Umbral: 1500.0[0m
+[0;32mI (294590) AudioRecorder: RMS: 3958.2 | Umbral: 1500.0[0m
+[0;32mI (294610) AudioRecorder: RMS: 4101.9 | Umbral: 1500.0[0m
+[0;32mI (294640) AudioRecorder: RMS: 4371.5 | Umbral: 1500.0[0m
+[0;32mI (294650) AudioRecorder: RMS: 3963.6 | Umbral: 1500.0[0m
+[0;32mI (294670) AudioRecorder: RMS: 2717.5 | Umbral: 1500.0[0m
+[0;32mI (294700) AudioRecorder: RMS: 2152.6 | Umbral: 1500.0[0m
+[0;32mI (294710) AudioRecorder: RMS: 2209.5 | Umbral: 1500.0[0m
+[0;32mI (294730) AudioRecorder: RMS: 3939.3 | Umbral: 1500.0[0m
+[0;32mI (294760) AudioRecorder: RMS: 4333.8 | Umbral: 1500.0[0m
+[0;32mI (294770) AudioRecorder: RMS: 5268.2 | Umbral: 1500.0[0m
+[0;32mI (294790) AudioRecorder: RMS: 4415.0 | Umbral: 1500.0[0m
+[0;32mI (295300) AudioRecorder: RMS: 13610.9 | Umbral: 1500.0[0m
+[0;32mI (295790) AudioRecorder: RMS: 1763.9 | Umbral: 1500.0[0m
+[0;32mI (296290) AudioRecorder: RMS: 8867.4 | Umbral: 1500.0[0m
+[0;32mI (296800) AudioRecorder: RMS: 3938.7 | Umbral: 1500.0[0m
+[0;32mI (297290) AudioRecorder: RMS: 969.2 | Umbral: 1500.0[0m
+[0;32mI (297790) AudioRecorder: RMS: 1367.3 | Umbral: 1500.0[0m
+[0;32mI (298300) AudioRecorder: RMS: 244.3 | Umbral: 1500.0[0m
+[0;32mI (298790) AudioRecorder: RMS: 418.2 | Umbral: 1500.0[0m
+[0;32mI (299290) AudioRecorder: RMS: 306.1 | Umbral: 1500.0[0m
+[0;32mI (299710) AudioRecorder: Grabacion finalizada: Silencio detectado[0m
+[0;32mI (299710) AudioRecorder: Duracion: 5.42 segundos[0m
+[0;32mI (299710) AudioRecorder: Muestras: 86720[0m
+[0;32mI (299710) AudioRecorder: Datos PCM: 173440 bytes[0m
+[0;32mI (302030) AudioFile: Eliminado el mas antiguo: /littlefs/audio_00000001.wav[0m
+[0;32mI (302030) AudioFile: Guardado: /littlefs/audio_00000009.wav | 5.42 s | 173484 bytes[0m
+[0;32mI (302030) AudioFile: Seleccion: 1/8 (audio_00000009.wav)[0m
+[0;32mI (302030) RobotVoice: Grabacion disponible en LittleFS[0m
+[0;32mI (302040) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (304050) AudioPlayer: Tono finalizado[0m
+[0;32mI (304250) RobotVoice: Sistema en espera[0m
+[0;32mI (306550) RobotVoice: Prepararse para grabar[0m
+[0;32mI (306550) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (308550) AudioPlayer: Tono finalizado[0m
+[0;32mI (309750) AudioRecorder: Esperando actividad vocal[0m
+[0;32mI (309770) AudioRecorder: RMS: 9095.5 | Umbral: 1500.0[0m
+[0;32mI (309800) AudioRecorder: RMS: 9927.6 | Umbral: 1500.0[0m
+[0;32mI (309810) AudioRecorder: RMS: 9333.9 | Umbral: 1500.0[0m
+[0;32mI (309830) AudioRecorder: RMS: 10653.9 | Umbral: 1500.0[0m
+[0;32mI (309860) AudioRecorder: RMS: 9671.7 | Umbral: 1500.0[0m
+[0;32mI (309870) AudioRecorder: RMS: 8822.7 | Umbral: 1500.0[0m
+[0;32mI (309890) AudioRecorder: RMS: 9588.9 | Umbral: 1500.0[0m
+[0;32mI (309920) AudioRecorder: RMS: 10073.3 | Umbral: 1500.0[0m
+[0;32mI (309930) AudioRecorder: RMS: 11737.5 | Umbral: 1500.0[0m
+[0;32mI (309950) AudioRecorder: RMS: 14642.6 | Umbral: 1500.0[0m
+[0;32mI (309950) AudioRecorder: Voz confirmada[0m
+[0;32mI (309980) AudioRecorder: RMS: 11977.4 | Umbral: 1500.0[0m
+[0;32mI (309990) AudioRecorder: RMS: 14853.9 | Umbral: 1500.0[0m
+[0;32mI (310010) AudioRecorder: RMS: 10120.3 | Umbral: 1500.0[0m
+[0;32mI (310040) AudioRecorder: RMS: 8043.8 | Umbral: 1500.0[0m
+[0;32mI (310050) AudioRecorder: RMS: 7692.1 | Umbral: 1500.0[0m
+[0;32mI (310070) AudioRecorder: RMS: 6336.9 | Umbral: 1500.0[0m
+[0;32mI (310100) AudioRecorder: RMS: 2917.4 | Umbral: 1500.0[0m
+[0;32mI (310110) AudioRecorder: RMS: 1850.4 | Umbral: 1500.0[0m
+[0;32mI (310130) AudioRecorder: RMS: 1651.2 | Umbral: 1500.0[0m
+[0;32mI (310160) AudioRecorder: RMS: 3639.9 | Umbral: 1500.0[0m
+[0;32mI (310170) AudioRecorder: RMS: 4798.2 | Umbral: 1500.0[0m
+[0;32mI (310190) AudioRecorder: RMS: 6876.5 | Umbral: 1500.0[0m
+[0;32mI (310220) AudioRecorder: RMS: 11171.6 | Umbral: 1500.0[0m
+[0;32mI (310230) AudioRecorder: RMS: 9774.7 | Umbral: 1500.0[0m
+[0;32mI (310250) AudioRecorder: RMS: 10649.6 | Umbral: 1500.0[0m
+[0;32mI (310760) AudioRecorder: RMS: 15925.4 | Umbral: 1500.0[0m
+[0;32mI (311250) AudioRecorder: RMS: 4758.6 | Umbral: 1500.0[0m
+[0;32mI (311750) AudioRecorder: RMS: 13871.7 | Umbral: 1500.0[0m
+[0;32mI (312260) AudioRecorder: RMS: 5651.5 | Umbral: 1500.0[0m
+[0;32mI (312750) AudioRecorder: RMS: 2297.1 | Umbral: 1500.0[0m
+[0;32mI (313250) AudioRecorder: RMS: 2582.1 | Umbral: 1500.0[0m
+[0;32mI (313760) AudioRecorder: RMS: 3409.4 | Umbral: 1500.0[0m
+[0;32mI (314250) AudioRecorder: RMS: 735.9 | Umbral: 1500.0[0m
+[0;32mI (314750) AudioRecorder: RMS: 2298.3 | Umbral: 1500.0[0m
+[0;32mI (315260) AudioRecorder: RMS: 3020.6 | Umbral: 1500.0[0m
+[0;32mI (315750) AudioRecorder: RMS: 1630.0 | Umbral: 1500.0[0m
+[0;32mI (316250) AudioRecorder: RMS: 1459.3 | Umbral: 1500.0[0m
+[0;32mI (316760) AudioRecorder: RMS: 1226.1 | Umbral: 1500.0[0m
+[0;32mI (317250) AudioRecorder: RMS: 655.2 | Umbral: 1500.0[0m
+[0;32mI (317750) AudioRecorder: RMS: 1364.6 | Umbral: 1500.0[0m
+[0;32mI (318230) AudioRecorder: Grabacion finalizada: Silencio detectado[0m
+[0;32mI (318230) AudioRecorder: Duracion: 8.48 segundos[0m
+[0;32mI (318230) AudioRecorder: Muestras: 135680[0m
+[0;32mI (318230) AudioRecorder: Datos PCM: 271360 bytes[0m
+[0;32mI (322010) AudioFile: Eliminado el mas antiguo: /littlefs/audio_00000002.wav[0m
+[0;32mI (322010) AudioFile: Guardado: /littlefs/audio_00000010.wav | 8.48 s | 271404 bytes[0m
+[0;32mI (322010) AudioFile: Seleccion: 1/8 (audio_00000010.wav)[0m
+[0;32mI (322020) RobotVoice: Grabacion disponible en LittleFS[0m
+[0;32mI (322020) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (324030) AudioPlayer: Tono finalizado[0m
+[0;32mI (324230) RobotVoice: Sistema en espera[0m
+[0;32mI (325670) RobotVoice: Prepararse para grabar[0m
+[0;32mI (325670) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (327660) AudioPlayer: Tono finalizado[0m
+[0;32mI (328860) AudioRecorder: Esperando actividad vocal[0m
+[0;32mI (328880) AudioRecorder: RMS: 529.0 | Umbral: 1500.0[0m
+[0;32mI (328910) AudioRecorder: RMS: 942.2 | Umbral: 1500.0[0m
+[0;32mI (328920) AudioRecorder: RMS: 1099.1 | Umbral: 1500.0[0m
+[0;32mI (328940) AudioRecorder: RMS: 1404.7 | Umbral: 1500.0[0m
+[0;32mI (328970) AudioRecorder: RMS: 1358.0 | Umbral: 1500.0[0m
+[0;32mI (328980) AudioRecorder: RMS: 1625.2 | Umbral: 1500.0[0m
+[0;32mI (329000) AudioRecorder: RMS: 1444.2 | Umbral: 1500.0[0m
+[0;32mI (329030) AudioRecorder: RMS: 1574.6 | Umbral: 1500.0[0m
+[0;32mI (329040) AudioRecorder: RMS: 1354.5 | Umbral: 1500.0[0m
+[0;32mI (329060) AudioRecorder: RMS: 1511.3 | Umbral: 1500.0[0m
+[0;32mI (329090) AudioRecorder: RMS: 1224.8 | Umbral: 1500.0[0m
+[0;32mI (329100) AudioRecorder: RMS: 1310.4 | Umbral: 1500.0[0m
+[0;32mI (329120) AudioRecorder: RMS: 914.5 | Umbral: 1500.0[0m
+[0;32mI (329150) AudioRecorder: RMS: 1406.3 | Umbral: 1500.0[0m
+[0;32mI (329160) AudioRecorder: RMS: 1499.0 | Umbral: 1500.0[0m
+[0;32mI (329180) AudioRecorder: RMS: 1183.4 | Umbral: 1500.0[0m
+[0;32mI (329210) AudioRecorder: RMS: 867.7 | Umbral: 1500.0[0m
+[0;32mI (329220) AudioRecorder: RMS: 430.8 | Umbral: 1500.0[0m
+[0;32mI (329240) AudioRecorder: RMS: 685.1 | Umbral: 1500.0[0m
+[0;32mI (329270) AudioRecorder: RMS: 639.9 | Umbral: 1500.0[0m
+[0;32mI (329280) AudioRecorder: RMS: 907.9 | Umbral: 1500.0[0m
+[0;32mI (329300) AudioRecorder: RMS: 893.9 | Umbral: 1500.0[0m
+[0;32mI (329330) AudioRecorder: RMS: 1093.2 | Umbral: 1500.0[0m
+[0;32mI (329340) AudioRecorder: RMS: 940.9 | Umbral: 1500.0[0m
+[0;32mI (329360) AudioRecorder: RMS: 1279.6 | Umbral: 1500.0[0m
+[0;32mI (329870) AudioRecorder: RMS: 3983.4 | Umbral: 1500.0[0m
+[0;32mI (329870) AudioRecorder: Voz confirmada[0m
+[0;32mI (330360) AudioRecorder: RMS: 3605.6 | Umbral: 1500.0[0m
+[0;32mI (330860) AudioRecorder: RMS: 4848.4 | Umbral: 1500.0[0m
+[0;32mI (331370) AudioRecorder: RMS: 1665.7 | Umbral: 1500.0[0m
+[0;32mI (331860) AudioRecorder: RMS: 706.4 | Umbral: 1500.0[0m
+[0;32mI (332360) AudioRecorder: RMS: 927.4 | Umbral: 1500.0[0m
+[0;32mI (332870) AudioRecorder: RMS: 3353.8 | Umbral: 1500.0[0m
+[0;32mI (333360) AudioRecorder: RMS: 4584.9 | Umbral: 1500.0[0m
+[0;32mI (333860) AudioRecorder: RMS: 649.3 | Umbral: 1500.0[0m
+[0;32mI (334370) AudioRecorder: RMS: 715.9 | Umbral: 1500.0[0m
+[0;32mI (334860) AudioRecorder: RMS: 986.7 | Umbral: 1500.0[0m
+[0;32mI (335360) AudioRecorder: RMS: 276.3 | Umbral: 1500.0[0m
+[0;32mI (335580) AudioRecorder: Grabacion finalizada: Silencio detectado[0m
+[0;32mI (335580) AudioRecorder: Duracion: 6.72 segundos[0m
+[0;32mI (335580) AudioRecorder: Muestras: 107520[0m
+[0;32mI (335580) AudioRecorder: Datos PCM: 215040 bytes[0m
+[0;32mI (338260) AudioFile: Eliminado el mas antiguo: /littlefs/audio_00000003.wav[0m
+[0;32mI (338260) AudioFile: Guardado: /littlefs/audio_00000011.wav | 6.72 s | 215084 bytes[0m
+[0;32mI (338260) AudioFile: Seleccion: 1/8 (audio_00000011.wav)[0m
+[0;32mI (338270) RobotVoice: Grabacion disponible en LittleFS[0m
+[0;32mI (338270) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (340280) AudioPlayer: Tono finalizado[0m
+[0;32mI (340480) RobotVoice: Sistema en espera[0m
+[0;32mI (341480) AudioFile: Cargado: /littlefs/audio_00000011.wav | 6.72 segundos[0m
+[0;32mI (341480) RobotVoice: Reproduciendo audio seleccionado[0m
+[0;32mI (341480) AudioPlayer: Reproduciendo PCM[0m
+[0;32mI (348140) AudioPlayer: Reproduccion PCM finalizada[0m
+[0;32mI (348340) RobotVoice: Sistema en espera[0m
+[0;32mI (350820) AudioFile: Seleccion: 2/8 (audio_00000010.wav)[0m
+[0;32mI (350820) AudioPlayer: Reproduciendo tono: 880 Hz[0m
+[0;32mI (350910) AudioPlayer: Tono finalizado[0m
+[0;32mI (351110) RobotVoice: Sistema en espera[0m
+[0;32mI (356670) AudioFile: Seleccion: 3/8 (audio_00000009.wav)[0m
+[0;32mI (356670) AudioPlayer: Reproduciendo tono: 880 Hz[0m
+[0;32mI (356760) AudioPlayer: Tono finalizado[0m
+[0;32mI (356960) RobotVoice: Sistema en espera[0m
+[0;32mI (357960) AudioFile: Seleccion: 4/8 (audio_00000008.wav)[0m
+[0;32mI (357960) AudioPlayer: Reproduciendo tono: 880 Hz[0m
+[0;32mI (358050) AudioPlayer: Tono finalizado[0m
+[0;32mI (358250) RobotVoice: Sistema en espera[0m
+[0;32mI (359290) AudioFile: Seleccion: 5/8 (audio_00000007.wav)[0m
+[0;32mI (359290) AudioPlayer: Reproduciendo tono: 880 Hz[0m
+[0;32mI (359390) AudioPlayer: Tono finalizado[0m
+[0;32mI (359590) RobotVoice: Sistema en espera[0m
+[0;32mI (359910) AudioFile: Seleccion: 6/8 (audio_00000006.wav)[0m
+[0;32mI (359910) AudioPlayer: Reproduciendo tono: 880 Hz[0m
+[0;32mI (360000) AudioPlayer: Tono finalizado[0m
+[0;32mI (360200) RobotVoice: Sistema en espera[0m
+[0;32mI (360500) AudioFile: Seleccion: 7/8 (audio_00000005.wav)[0m
+[0;32mI (360500) AudioPlayer: Reproduciendo tono: 880 Hz[0m
+[0;32mI (360590) AudioPlayer: Tono finalizado[0m
+[0;32mI (360790) RobotVoice: Sistema en espera[0m
+[0;32mI (361190) AudioFile: Seleccion: 8/8 (audio_00000004.wav)[0m
+[0;32mI (361190) AudioPlayer: Reproduciendo tono: 880 Hz[0m
+[0;32mI (361280) AudioPlayer: Tono finalizado[0m
+[0;32mI (361480) RobotVoice: Sistema en espera[0m
+[0;32mI (366900) AudioFile: Cargado: /littlefs/audio_00000004.wav | 13.74 segundos[0m
+[0;32mI (366900) RobotVoice: Reproduciendo audio seleccionado[0m
+[0;32mI (366900) AudioPlayer: Reproduciendo PCM[0m
+[0;32mI (380570) AudioPlayer: Reproduccion PCM finalizada[0m
+[0;32mI (380770) RobotVoice: Sistema en espera[0m
+[0;32mI (382470) AudioFile: Cargado: /littlefs/audio_00000004.wav | 13.74 segundos[0m
+[0;32mI (382470) RobotVoice: Reproduciendo audio seleccionado[0m
+[0;32mI (382470) AudioPlayer: Reproduciendo PCM[0m
+[0;32mI (396140) AudioPlayer: Reproduccion PCM finalizada[0m
+[0;32mI (396340) RobotVoice: Sistema en espera[0m
+[0;32mI (397500) AudioFile: Seleccion: 1/8 (audio_00000011.wav)[0m
+[0;32mI (397500) AudioPlayer: Reproduciendo tono: 880 Hz[0m
+[0;32mI (397590) AudioPlayer: Tono finalizado[0m
+[0;32mI (397790) RobotVoice: Sistema en espera[0m
+[0;32mI (399970) AudioFile: Seleccion: 2/8 (audio_00000010.wav)[0m
+[0;32mI (399970) AudioPlayer: Reproduciendo tono: 880 Hz[0m
+[0;32mI (400070) AudioPlayer: Tono finalizado[0m
+[0;32mI (400270) RobotVoice: Sistema en espera[0m
+[0;32mI (404480) AudioFile: Cargado: /littlefs/audio_00000010.wav | 8.48 segundos[0m
+[0;32mI (404480) RobotVoice: Reproduciendo audio seleccionado[0m
+[0;32mI (404480) AudioPlayer: Reproduciendo PCM[0m
+[0;32mI (412890) AudioPlayer: Reproduccion PCM finalizada[0m
+[0;32mI (413090) RobotVoice: Sistema en espera[0m
+[0;32mI (650) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (658) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (659) cpu_start: Pro cpu start user code[0m
+[0;32mI (659) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (661) app_init: Application information:[0m
+[0;32mI (664) app_init: Project name:     RobotVoice[0m
+[0;32mI (669) app_init: App version:      1[0m
+[0;32mI (672) app_init: Compile time:     Dec 26 2026 18:42:41[0m
+[0;32mI (677) app_init: ELF file SHA256:  655a9856a...[0m
+[0;32mI (681) app_init: ESP-IDF:          v6.0.2[0m
+[0;32mI (685) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (689) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (693) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (697) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (703) heap_init: At 3FC96A30 len 00052CE0 (331 KiB): RAM[0m
+[0;32mI (708) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (713) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (719) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (724) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (731) spi_flash: detected chip: generic[0m
+[0;32mI (734) spi_flash: flash io: dio[0m
+[0;32mI (737) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (744) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (750) main_task: Started on CPU0[0m
+[0;32mI (750) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (760) main_task: Calling app_main()[0m
+[0;32mI (760) RobotVoice: Iniciando RobotVoice[0m
+[0;32mI (770) Storage: NVS inicializada correctamente[0m
+[0;32mI (820) Storage: LittleFS montado correctamente[0m
+[0;32mI (820) Storage: Capacidad: 8388608 bytes[0m
+[0;32mI (820) Storage: Utilizado: 1765376 bytes[0m
+[0;32mI (820) Storage: Disponible: 6623232 bytes[0m
+[0;32mI (830) Storage: Archivo persistente encontrado[0m
+[0;32mI (840) Storage: Contenido: RobotVoice Storage OK[0m
+[0;32mI (840) Storage: Test LittleFS exitoso[0m
+[0;32mI (850) Storage: Contador NVS: 47[0m
+[0;32mI (920) AudioFile: Recuperados 8 audios persistentes[0m
+[0;32mI (920) AudioFile: Seleccion: 1/8 (audio_00000011.wav)[0m
+[0;32mI (930) AudioPlayer: I2S1 inicializado[0m
+[0;32mI (930) AudioRecorder: I2S0 inicializado[0m
+[0;32mI (930) Buttons: Tres botones inicializados: GPIO 2, 5, 41[0m
+[0;32mI (940) RobotVoice: Sistema preparado[0m
+[0;32mI (6140) AudioFile: Cargado: /littlefs/audio_00000011.wav | 6.72 segundos[0m
+[0;32mI (6140) RobotVoice: Reproduciendo audio seleccionado[0m
+[0;32mI (6140) AudioPlayer: Reproduciendo PCM[0m
+[0;32mI (12790) AudioPlayer: Reproduccion PCM finalizada[0m
+[0;32mI (12990) RobotVoice: Sistema en espera[0m
+[0;32mI (13890) AudioFile: Seleccion: 2/8 (audio_00000010.wav)[0m
+[0;32mI (13890) AudioPlayer: Reproduciendo tono: 880 Hz[0m
+[0;32mI (13980) AudioPlayer: Tono finalizado[0m
+[0;32mI (14180) RobotVoice: Sistema en espera[0m
+[0;32mI (14680) AudioFile: Seleccion: 3/8 (audio_00000009.wav)[0m
+[0;32mI (14680) AudioPlayer: Reproduciendo tono: 880 Hz[0m
+[0;32mI (14770) AudioPlayer: Tono finalizado[0m
+[0;32mI (14970) RobotVoice: Sistema en espera[0m
+[0;32mI (15310) AudioFile: Seleccion: 4/8 (audio_00000008.wav)[0m
+[0;32mI (15310) AudioPlayer: Reproduciendo tono: 880 Hz[0m
+[0;32mI (15400) AudioPlayer: Tono finalizado[0m
+[0;32mI (15600) RobotVoice: Sistema en espera[0m
+[0;32mI (15940) AudioFile: Seleccion: 5/8 (audio_00000007.wav)[0m
+[0;32mI (15940) AudioPlayer: Reproduciendo tono: 880 Hz[0m
+[0;32mI (16030) AudioPlayer: Tono finalizado[0m
+[0;32mI (16230) RobotVoice: Sistema en espera[0m
+[0;32mI (16570) AudioFile: Seleccion: 6/8 (audio_00000006.wav)[0m
+[0;32mI (16570) AudioPlayer: Reproduciendo tono: 880 Hz[0m
+[0;32mI (16660) AudioPlayer: Tono finalizado[0m
+[0;32mI (16860) RobotVoice: Sistema en espera[0m
+[0;32mI (17180) AudioFile: Seleccion: 7/8 (audio_00000005.wav)[0m
+[0;32mI (17180) AudioPlayer: Reproduciendo tono: 880 Hz[0m
+[0;32mI (17280) AudioPlayer: Tono finalizado[0m
+[0;32mI (17480) RobotVoice: Sistema en espera[0m
+[0;32mI (19920) AudioFile: Cargado: /littlefs/audio_00000005.wav | 4.70 segundos[0m
+[0;32mI (19920) RobotVoice: Reproduciendo audio seleccionado[0m
+[0;32mI (19920) AudioPlayer: Reproduciendo PCM[0m
+[0;32mI (24550) AudioPlayer: Reproduccion PCM finalizada[0m
+[0;32mI (24750) RobotVoice: Sistema en espera[0m
+[0;32mI (650) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (658) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (659) cpu_start: Pro cpu start user code[0m
+[0;32mI (659) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (661) app_init: Application information:[0m
+[0;32mI (664) app_init: Project name:     RobotVoice[0m
+[0;32mI (669) app_init: App version:      1[0m
+[0;32mI (672) app_init: Compile time:     Dec 26 2026 18:42:41[0m
+[0;32mI (677) app_init: ELF file SHA256:  655a9856a...[0m
+[0;32mI (681) app_init: ESP-IDF:          v6.0.2[0m
+[0;32mI (685) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (689) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (693) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (697) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (703) heap_init: At 3FC96A30 len 00052CE0 (331 KiB): RAM[0

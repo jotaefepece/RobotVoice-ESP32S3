@@ -1,0 +1,20 @@
+Command: ninja all
+[1/11] Performing build step for 'bootloader'
+[1/1] cd /home/jfpc/xxESP-IDF/RobotVoice/build/bootloader && /home/jfpc/.espressif/tools/python/v6.0.2/venv/bin/python /home/jfpc/.espressif/v6.0.2/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /home/jfpc/xxESP-IDF/RobotVoice/build/bootloader/bootloader.bin
+Bootloader binary size 0x5240 bytes. 0x2dc0 bytes (36%) free.
+[2/11] No install step for 'bootloader'
+[3/11] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/RobotVoice.cpp.obj
+[4/11] Completed 'bootloader'
+[5/11] Building CXX object esp-idf/storage/CMakeFiles/__idf_storage.dir/storage.cpp.obj
+[6/11] Linking C static library esp-idf/storage/libstorage.a
+[7/11] Linking C static library esp-idf/main/libmain.a
+[8/11] Generating esp-idf/esp_system/ld/sections.ld
+[9/11] Linking CXX executable RobotVoice.elf
+[10/11] Generating binary image from built executable
+esptool v5.3.1
+Creating ESP32-S3 image...
+Merged 3 ELF sections.
+Successfully created ESP32-S3 image.
+Generated /home/jfpc/xxESP-IDF/RobotVoice/build/RobotVoice.bin
+[11/11] cd /home/jfpc/xxESP-IDF/RobotVoice/build && /home/jfpc/.espressif/tools/python/v6.0.2/venv/bin/python /home/jfpc/.espressif/v6.0.2/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/jfpc/xxESP-IDF/RobotVoice/build/partition_table/partition-table.bin /home/jfpc/xxESP-IDF/RobotVoice/build/RobotVoice.bin
+RobotVoice.bin binary size 0x39590 bytes. Smallest app partition is 0x7f0000 bytes. 0x7b6a70 bytes (97%) free.

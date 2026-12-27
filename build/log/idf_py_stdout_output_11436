@@ -1,0 +1,146 @@
+Command: /home/jfpc/.espressif/tools/python/v6.0.2/venv/bin/python /home/jfpc/.espressif/v6.0.2/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/jfpc/xxESP-IDF/RobotVoice/build/RobotVoice.elf /home/jfpc/xxESP-IDF/RobotVoice/build/bootloader/bootloader.elf -m '/home/jfpc/.espressif/tools/python/v6.0.2/venv/bin/python' '/home/jfpc/.espressif/v6.0.2/esp-idf/tools/idf.py' '-p' '/dev/ttyACM0'
+[0;32mI (103) esp_image: segment 1: paddr=0001e3ec vaddr=3fc92700 sizeESP-ROM:esp32s3-20210327[0m
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x9 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403794fa
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xda0
+load:0x403cb700,len:0x2f54
+entry 0x403c8908
+[0;32mI (24) boot: ESP-IDF v6.0.2 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec  8 2026 18:24:04[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.4[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (43) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 007f0000[0m
+[0;32mI (75) boot:  3 littlefs         Unknown data     01 83 00800000 00800000[0m
+[0;32mI (82) boot: End of partition table[0m
+[0;32mI (85) esp_image: segment 0: paddr=00010020 vaddr=3c030020 size=0e3c4h ( 58308) map[0m
+[0;32mI (103) esp_image: segment 1: paddr=0001e3ec vaddr=3fc92700 size=01c2ch (  7212) load[0m
+[0;32mI (105) esp_image: segment 2: paddr=00020020 vaddr=42000020 size=23c6ch (146540) map[0m
+[0;32mI (134) esp_image: segment 3: paddr=00043c94 vaddr=3fc9432c size=01aach (  6828) load[0m
+[0;32mI (136) esp_image: segment 4: paddr=00045748 vaddr=40374000 size=0e610h ( 58896) load[0m
+[0;32mI (152) esp_image: segment 5: paddr=00053d60 vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (158) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (159) boot: Disabling RNG early entropy source...[0m
+[0;32mI (170) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (170) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (170) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (172) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (176) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (181) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (185) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (190) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (194) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (199) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (204) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (208) MSPI Timing: Enter psram timing tuning[0m
+[0;32mI (213) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (216) esp_psram: Speed: 80MHz[0m
+[0;32mI (219) cpu_start: Multicore app[0m
+[0;32mI (655) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (663) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (664) cpu_start: Pro cpu start user code[0m
+[0;32mI (664) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (665) app_init: Application information:[0m
+[0;32mI (669) app_init: Project name:     RobotVoice[0m
+[0;32mI (673) app_init: App version:      1[0m
+[0;32mI (677) app_init: Compile time:     Dec 26 2026 18:42:41[0m
+[0;32mI (682) app_init: ELF file SHA256:  c38756b41...[0m
+[0;32mI (686) app_init: ESP-IDF:          v6.0.2[0m
+[0;32mI (690) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (694) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (698) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (702) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (708) heap_init: At 3FC96880 len 00052E90 (331 KiB): RAM[0m
+[0;32mI (713) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (718) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (723) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (729) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (736) spi_flash: detected chip: generic[0m
+[0;32mI (739) spi_flash: flash io: dio[0m
+[0;32mI (742) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (748) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (755) main_task: Started on CPU0[0m
+[0;32mI (755) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (765) main_task: Calling app_main()[0m
+[0;32mI (765) RobotVoice: Iniciando RobotVoice[0m
+[0;32mI (775) Storage: NVS inicializada correctamente[0m
+[0;32mI (785) Storage: LittleFS montado correctamente[0m
+[0;32mI (785) Storage: Capacidad: 8388608 bytes[0m
+[0;32mI (785) Storage: Utilizado: 8192 bytes[0m
+[0;32mI (785) Storage: Disponible: 8380416 bytes[0m
+[0;32mI (795) Storage: Archivo persistente encontrado[0m
+[0;32mI (795) Storage: Contenido: RobotVoice Storage OK[0m
+[0;32mI (805) Storage: Test LittleFS exitoso[0m
+[0;32mI (815) Storage: Contador NVS: 33[0m
+[0;32mI (815) AudioPlayer: I2S1 inicializado[0m
+[0;32mI (815) AudioRecorder: I2S0 inicializado[0m
+[0;32mI (815) Buttons: Botones inicializados[0m
+[0;32mI (815) RobotVoice: Sistema preparado[0m
+[0;32mI (14145) RobotVoice: Prepararse para grabar[0m
+[0;32mI (14145) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (16145) AudioPlayer: Tono finalizado[0m
+[0;32mI (16855) AudioRecorder: Esperando actividad vocal[0m
+[0;32mI (16865) AudioRecorder: Voz detectada[0m
+[0;32mI (17345) AudioRecorder: RMS: 5374.0 | Umbral: 1500.0[0m
+[0;32mI (17845) AudioRecorder: RMS: 2886.7 | Umbral: 1500.0[0m
+[0;32mI (18355) AudioRecorder: RMS: 3143.8 | Umbral: 1500.0[0m
+[0;32mI (18845) AudioRecorder: RMS: 3492.4 | Umbral: 1500.0[0m
+[0;32mI (19345) AudioRecorder: RMS: 6311.4 | Umbral: 1500.0[0m
+[0;32mI (19855) AudioRecorder: RMS: 4063.2 | Umbral: 1500.0[0m
+[0;32mI (20345) AudioRecorder: RMS: 6780.4 | Umbral: 1500.0[0m
+[0;32mI (20845) AudioRecorder: RMS: 5716.3 | Umbral: 1500.0[0m
+[0;32mI (21355) AudioRecorder: RMS: 2919.2 | Umbral: 1500.0[0m
+[0;32mI (21845) AudioRecorder: RMS: 9081.2 | Umbral: 1500.0[0m
+[0;32mI (22345) AudioRecorder: RMS: 6413.4 | Umbral: 1500.0[0m
+[0;32mI (22855) AudioRecorder: RMS: 4544.7 | Umbral: 1500.0[0m
+[0;32mI (23345) AudioRecorder: RMS: 176.5 | Umbral: 1500.0[0m
+[0;32mI (23845) AudioRecorder: RMS: 673.8 | Umbral: 1500.0[0m
+[0;32mI (24355) AudioRecorder: RMS: 734.3 | Umbral: 1500.0[0m
+[0;32mI (24845) AudioRecorder: RMS: 401.0 | Umbral: 1500.0[0m
+[0;32mI (25075) AudioRecorder: Grabacion finalizada: Silencio detectado[0m
+[0;32mI (25075) AudioRecorder: Duracion: 8.22 segundos[0m
+[0;32mI (25075) AudioRecorder: Muestras: 131520[0m
+[0;32mI (25075) AudioRecorder: Datos PCM: 263040 bytes[0m
+[0;32mI (25075) RobotVoice: Grabacion disponible[0m
+[0;32mI (25085) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (27095) AudioPlayer: Tono finalizado[0m
+[0;32mI (27095) RobotVoice: Sistema en espera[0m
+[0;32mI (30415) RobotVoice: Reproduciendo ultima grabacion[0m
+[0;32mI (30415) AudioPlayer: Reproduciendo PCM[0m
+[0;32mI (38565) AudioPlayer: Reproduccion PCM finalizada[0m
+[0;32mI (38765) RobotVoice: Sistema en espera[0m
+[0;32mI (44045) RobotVoice: Prepararse para grabar[0m
+[0;32mI (44045) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (46035) AudioPlayer: Tono finalizado[0m
+[0;32mI (46745) AudioRecorder: Esperando actividad vocal[0m
+[0;32mI (46755) AudioRecorder: Voz detectada[0m
+[0;32mI (47235) AudioRecorder: RMS: 223.4 | Umbral: 1500.0[0m
+[0;32mI (47735) AudioRecorder: RMS: 615.9 | Umbral: 1500.0[0m
+[0;32mI (48245) AudioRecorder: RMS: 302.3 | Umbral: 1500.0[0m
+[0;32mI (48735) AudioRecorder: RMS: 491.7 | Umbral: 1500.0[0m
+[0;32mI (49235) AudioRecorder: RMS: 371.8 | Umbral: 1500.0[0m
+[0;32mI (49745) AudioRecorder: RMS: 261.9 | Umbral: 1500.0[0m
+[0;32mI (50075) AudioRecorder: Grabacion finalizada: Silencio detectado[0m
+[0;32mI (50075) AudioRecorder: Duracion: 3.34 segundos[0m
+[0;32mI (50075) AudioRecorder: Muestras: 53440[0m
+[0;32mI (50075) AudioRecorder: Datos PCM: 106880 bytes[0m
+[0;32mI (50075) RobotVoice: Grabacion disponible[0m
+[0;32mI (50085) AudioPlayer: Reproduciendo tono: 440 Hz[0m
+[0;32mI (52085) AudioPlayer: Tono finalizado[0m
+[0;32mI (52085) RobotVoice: Sistema en espera[0m
+[0;32mI (57985) RobotVoice: Reproduciendo ultima grabacion[0m
+[0;32mI (57985) AudioPlayer: Reproduciendo PCM[0m
+[0;32mI (61265) AudioPlayer: Reproduccion PCM finalizada[0m
+[0;32mI (61465) RobotVoice: Sistema en espera[0m
