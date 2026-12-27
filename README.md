@@ -155,8 +155,6 @@ The eight-file capacity is designed around the configured maximum recording dura
 
 ### Hardware prototype
 
-![RobotVoice prototypes](docs/dual-prototype-test.jpg)
-
 <img src="docs/dual-prototype-test.jpg" 
      alt="RobotVoice prototypes" width="650">
 
